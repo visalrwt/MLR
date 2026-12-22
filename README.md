@@ -45,7 +45,7 @@ fold counts are based on.
 | Bond geometry | `BL(C28-Pd)`, `BL(C12-Pd)`, `BA (C28-Pd-C12)`, `BA(N-C-N)` | Pd–C bond lengths and bite/chelate angles |
 | Buried volume | `%Vbur(3.0Å)`, `%Vbur(3.5Å)`, `%Vbur(4.0Å)` | Percent buried volume at three sphere radii |
 | NPA charges | `NPA (C28)`, `NPA (C12)`, `NPA (Pd)`, `NPA (Cipso)`, `NPA (O)` | Natural population analysis charges |
-| Mayer bond orders | `MC(C28)`, `MC(C12)`, `MC(Pd)`, `SP_MC(...)` | Mayer bond-order (MC) descriptors, full and single-point |
+| Mulliken Charge | `MC(C28)`, `MC(C12)`, `MC(Pd)`, `SP_MC(...)` | Mulliken Charge (MC) descriptors, full and single-point |
 | Pd d-orbital description | `Occ.(dxy)_Pd` … `Occ.dz2)_Pd`, `E_dxy_Pd` … `E_dz2_Pd` | d-orbital occupancies and orbital energies at Pd |
 | Donor–acceptor terms | `E_Pd(LP)-C28(LP*)`, `E_C28(LP)-Pd(LP*)`, `Occ._Pd(LP)`, `E_Pd(LP)` | NBO-style charge-transfer and lone-pair terms |
 | Ligand frontier orbitals | `HOMO_L`, `LUMO_L`, `LU-HO_L`, `μ_L`, `η_L`, `SP_HOMO_L` … | Free-ligand orbital energies, gap, chemical potential and hardness |

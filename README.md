@@ -41,7 +41,7 @@ fold counts are based on.
 
 | Family | Example columns | Meaning |
 | --- | --- | --- |
-| Interaction energetics | `ΔGint`, `Eint`, `ΔHint`, `SP_Eint` | Complex interaction energy, enthalpy and their single-point (`SP`) counterparts |
+| Thermochemical energetics | `ΔGint`, `Eint`, `ΔHint`, `SP_Eint` | Complex energy and their single-point (`SP`) counterparts |
 | Bond geometry | `BL(C28-Pd)`, `BL(C12-Pd)`, `BA(C28-Pd-C12)`, `BA(N-C-N)` | Pd–C bond lengths and bite/chelate angles |
 | Buried volume | `%Vbur(3.0Å)`, `%Vbur(3.5Å)`, `%Vbur(4.0Å)` | Percent buried volume at three sphere radii |
 | NPA charges | `NPA(C28)`, `NPA(C12)`, `NPA(Pd)`, `NPA(Cipso)`, `NPA(O)` | Natural population analysis charges |

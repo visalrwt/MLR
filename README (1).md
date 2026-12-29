@@ -12,7 +12,7 @@ its descriptor choice are. The workflow also predicts 20 external-test ligands a
 
 | File | Description |
 | --- | --- |
-| `r1_c3_nested_loocv_Test_Set_20.ipynb` | The complete workflow: nested LOOCV, final full-data model, external predictions, and two publication-analysis modules that produce figures and tables. |
+| `Workflow.ipynb` | The complete workflow: nested LOOCV, final full-data model, external predictions, and two publication-analysis modules that produce figures and tables. |
 | `Training Set_21.csv` | 21 ligands × 65 columns: DFT descriptors plus the experimental target. |
 | `Test Set_20.csv` | 20 ligands (L22–L41) × 62 columns: descriptors only, no experimental target. |
 
@@ -41,7 +41,7 @@ fold counts are based on.
 
 | Family | Example columns | Meaning |
 | --- | --- | --- |
-| Interaction energetics | `ΔG_int`, `E(RwB97XD)_int`, `ΔH(RwB97XD)_int`, `SP_E(RwB97XD)_int` | Complex interaction energy, enthalpy and their single-point (`SP_`) counterparts |
+| Interaction energetics | `ΔG_int`, `E_int`, `ΔH_int`, `SP_E_int` | Complex interaction energy, enthalpy and their single-point (`SP_`) counterparts |
 | Bond geometry | `BL(C28-Pd)`, `BL(C12-Pd)`, `BA (C28-Pd-C12)`, `BA(N-C-N)` | Pd–C bond lengths and bite/chelate angles |
 | Buried volume | `%Vbur(3.0Å)`, `%Vbur(3.5Å)`, `%Vbur(4.0Å)` | Percent buried volume at three sphere radii |
 | NPA charges | `NPA (C28)`, `NPA (C12)`, `NPA (Pd)`, `NPA (Cipso)`, `NPA (O)` | Natural population analysis charges |

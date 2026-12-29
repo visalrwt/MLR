@@ -52,7 +52,7 @@ fold counts are based on.
 | Other electronic | `MMint`, `P(α)int`, `DMint`, `DM(SP)int`, `HC(Cv)int`, `E(S)int` | Dipole moment, polarizability, heat capacity, entropy and related terms |
 | Steric | `TolmanCAint`, `B1Sp2`, `B5Sp2`, `LSp2` | Tolman cone angle and Sterimol width/length parameters |
 
-Naming convention: `int` = computed for the full complex/interaction, `L` = free-ligand value,
+Naming convention: `int` = computed for the full complex, `L` = free-ligand value,
 `SP` = single-point value.
 
 ---
